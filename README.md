@@ -18,5 +18,5 @@
 
 - Senior Research Scientist @ Dell Technologies
 - _Fun fact_ - I'm also a [music producer](https://open.spotify.com/artist/5VYUbhKpehcGwceLDeb1WU), a [photographer](https://www.instagram.com/flarizeshots/), and a [digital artist](https://www.instagram.com/flarizeart/)!
-- Contact me: hossamielghamry@outlook.com
+- Contact me: hossamielghamry@gmail.com
 
